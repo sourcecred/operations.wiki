@@ -6,7 +6,7 @@ The SourceCred community uses:
 - [GitHub] for code and task management. Key parts of the GitHub organization:
   - [`sourcecred/sourcecred`](/sourcecred/sourcecred): core SourceCred codebase;
   - [`sourcecred/docs`](/sourcecred/docs): website and documentation;
-  - [`sourcecred/operations`](/sourcecred/operations): all meta-project & operational work, such as design files, task management across repos, etc.
+  - [`sourcecred/operations`](/sourcecred/operations): meta-project & operational work, design files, task management across repos, etc.
   - [`sourcecred/example-instance`](/sourcecred/example-instance): template repository for starting a new SourceCred instance.
 
 [Discord]: https://sourcecred.io/discord
