@@ -80,7 +80,7 @@ Certain words have multiple meanings, or overlapping tenses (e.g. “lead” is 
 Example: use *led* as the past tense of the verb *to lead*, to make it clear what a sentence like this means: _“I lead the original Operations project.”_ If you *led* the project in the past, but not anymore, that sentence remains grammatically correct but the meaning will likely be misunderstood.
 
 #### Use of emoji
-Emojis give flair and color to otherwise dry texts.
+Emojis give flair and color to otherwise dry texts. They add personality, but they don’t necessarily add _meaning_. Be mindful not to rely on emojis to communicate critical information, as you cannot control the circumstances or technologies of another person reading this.
 
 - ✅ Do use emoji to complement still-complete, clear (and accessible) sentences;
 - ❌ Replace necessary words with emojis.
