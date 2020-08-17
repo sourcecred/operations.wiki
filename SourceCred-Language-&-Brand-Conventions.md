@@ -35,7 +35,7 @@ A project can use a single policy, or a combination of two policies, **IMMEDIATE
 
 ### Use active voice
 Example:  
-**Do use:** _“Join our Discord to meet other contributors”_. 
+**Do use:** _“Join our Discord to meet other contributors”_.  
 **Don’t do:** “Joining our Discord allows you to meet other contributors.”
 
 ### Positive before negative
@@ -48,7 +48,9 @@ That second version was originally written as the explanation for this. It immed
 Where applicable, start with the action (_what_ you do, and _how_), then the action’s purpose (_why_ you would do it), and provide context if needed.
 
 #### Disambiguate words
-Certain words have multiple meanings, or overlapping tenses (e.g. “lead” is both present and past tense). Avoid ambiguous interpretations wherever possible to improve reading comfort and speed, and also to accommodate people for whom English may not be a primary language. Example: use *led* as the past tense of the verb *to lead*, to make it clear what a sentence like this means: _“I lead the original Operations project.”_ If you *led* the project in the past, but not anymore, that sentence remains grammatically correct but the meaning will likely be misunderstood.
+Certain words have multiple meanings, or overlapping tenses (e.g. “lead” is both present and past tense). Avoid ambiguous interpretations wherever possible to improve reading comfort and speed, and also to accommodate people for whom English may not be a primary language. 
+
+Example: use *led* as the past tense of the verb *to lead*, to make it clear what a sentence like this means: _“I lead the original Operations project.”_ If you *led* the project in the past, but not anymore, that sentence remains grammatically correct but the meaning will likely be misunderstood.
 
 #### Avoid run-on sentences
 When we speak out loud, you know, while talking either on voice chat or in person, it’s easy for us to go on a tangent but not to 
