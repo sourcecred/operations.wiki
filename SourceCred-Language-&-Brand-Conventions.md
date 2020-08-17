@@ -19,7 +19,7 @@ Grain is a community-specific digital currency (a token), issued on the basis of
 SourceCred Harvests are the Grain distribution mechanism, and is a two-fold process: 
 measuring the Cred earned by all contributors since the last Harvest, as well as lifetime Cred scores for all contributors period, 
 
-#### Harvesting / Grain Distribution Policies
+#### Harvesting (Grain Distribution) Policies
 
 ⚠️ **NOTE: FUTURE FEATURE PROPOSAL**  
 There are three different policies you can use for grain distribution in each Harvest:
