@@ -21,7 +21,7 @@ measuring the Cred earned by all contributors since the last Harvest, as well as
 
 #### Harvesting / Grain Distribution Policies
 
-⚠️ **NOTE: FUTURE FEATURE PROPOSAL**. 
+⚠️ **NOTE: FUTURE FEATURE PROPOSAL**  
 There are three different policies you can use for grain distribution in each Harvest:
 
 - **IMMEDIATE:** splits Grain evenly based on everyone’s Cred earned per the most recent Cred interval. (default: last week)
