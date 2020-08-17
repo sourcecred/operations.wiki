@@ -34,12 +34,12 @@ A project can use a single policy, or a combination of two policies, **IMMEDIATE
 ## Writing Voice, Language, And Text Formatting
 
 ### Use active voice
-Example: 
-**Do use:** _“Join our Discord to meet other contributors”_
+Example:  
+**Do use:** _“Join our Discord to meet other contributors”_. 
 **Don’t do:** “Joining our Discord allows you to meet other contributors.”
 
 ### Positive before negative
-**Do say:** List positives or benefits in a sentence first, _before_ listing the downsides or negatives.
+**Do say:** List positives or benefits in a sentence first, _before_ listing the downsides or negatives.  
 **Don’t say:** Avoid listing the downsides or negatives in a sentence _before_ listing the positives or benefits.
 
 That second version was originally written as the explanation for this. It immediately became the example illustrating the point.
