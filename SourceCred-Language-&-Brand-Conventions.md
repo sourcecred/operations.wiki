@@ -31,20 +31,45 @@ There are three different policies you can use for grain distribution in each Ha
 
 A project can use a single policy, or a combination of two policies, **IMMEDIATE** and either **BALANCED** or **EQUALIZER**, with different Grain payout amounts for each policy if desired. BALANCED and EQUALIZER are mutually exclusive.
 
-## Writing Voice, Language, And Text Formatting
+## Syntax and document structure formatting
 
-### Use active voice
+Use the Markdown headings in documentation and wiki pages to create a consistent outline:
+
+```markdown
+# Heading 1 is the page title, and should be reserved for the title field of a document or page;
+## Heading 2 is for all top level sub-headings within a document, when there is more than one section;
+### Heading 3…
+#### Heading 4…
+##### Heading 5 and…
+###### Heading 6 are for sub-headings dividing a higher-level section into more than one sub-section.
+```
+
+Use of every level consecutively is not required. For instance, this wiki page itself uses `##` (2) and `####` (4) for its sections.
+
+## Writing voice, language, and text features
+
+#### Use active & actioning voice
+Active voice describes sentences where the subject performs the action of a verb, whereas in passive voice the subject is acted upon by the verb. (Serendipitously, the first half of that sentence is in active voice, while the second half is in passive voice.)
+
 Example:  
-**Do use:** _“Join our Discord to meet other contributors”_.  
-**Don’t do:** “Joining our Discord allows you to meet other contributors.”
+**Do use:** _“Join our Discord to meet other contributors.”_  
+**Don’t do:** “Joining our Discord will allow you to meet other contributors.”
 
-### Positive before negative
+This [YourDictionary.com page on active versus passive voice](https://examples.yourdictionary.com/examples-of-active-and-passive-voice.html) explains the differences with a lot more depth and examples.
+
+#### Use descriptive link texts
+Links can be taken out of the context of their containing sentence, which is a common way that screen reader users navigate through webpages. In the active voice section above, the link text reads “YourDictionary.com page on active versus passive voice” by itself. If the link had instead been for “This YourDictionary.com page” (or worse, just “This”), out of context it would not explain where it takes the user.
+
+✅ Make links like “[Join our Discord server](https://sourcecred.io/discord)”
+❌ Don’t make links like “Join our Discord Server by [clicking here](https://sourcecred.io/discord)”
+
+#### Positive before negative
 **Do say:** List positives or benefits in a sentence first, _before_ listing the downsides or negatives.  
 **Don’t say:** Avoid listing the downsides or negatives in a sentence _before_ listing the positives or benefits.
 
 That second version was originally written as the explanation for this. It immediately became the example illustrating the point.
 
-### Action-Purpose-Context
+#### Action-Purpose-Context
 Where applicable, start with the action (_what_ you do, and _how_), then the action’s purpose (_why_ you would do it), and provide context if needed.
 
 #### Disambiguate words
@@ -52,5 +77,17 @@ Certain words have multiple meanings, or overlapping tenses (e.g. “lead” is 
 
 Example: use *led* as the past tense of the verb *to lead*, to make it clear what a sentence like this means: _“I lead the original Operations project.”_ If you *led* the project in the past, but not anymore, that sentence remains grammatically correct but the meaning will likely be misunderstood.
 
+#### Use of emoji
+Emojis give flair and color to otherwise dry texts.
+
+- ✅ Do use emoji to complement still-complete, clear (and accessible) sentences;
+- ❌ Replace necessary words with emojis.
+
+A screen reader or visually impaired user may hear the second item as an instruction, rather than an example of what _not_ to do.
+
 #### Avoid run-on sentences
-When we speak out loud, you know, while talking either on voice chat or in person, it’s easy for us to go on a tangent but not to 
+One of our contributors (*cough*Faruk*cough*) has a tendency to write sentences that continue going like a long stream of thought, with multiple compound clauses to explain concepts just mentioned, often full of commas, and having a somewhat erratic or inconsistent flow, as a result.
+
+Try not to do _that. 👆🏼_
+
+(Transparency: Faruk wrote that sentence himself.)
