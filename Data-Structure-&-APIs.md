@@ -11,7 +11,6 @@ These data models describe what values are available for the SC Explorer User In
 - Current Cred score
 - Cred earned per `<variable time period>` (default: week)
 - Cred earned over lifetime
-
 - Current Grain owned
 - Grain earned since last Harvest
 - Grain earned over lifetime
