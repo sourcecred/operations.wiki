@@ -39,7 +39,10 @@ Example:
 **Don’t do:** “Joining our Discord allows you to meet other contributors.”
 
 ### Positive before negative
-Avoid listing the downsides or negatives in a sentence _before_ listing the positives or benefits.
+**Do say:** List positives or benefits in a sentence first, _before_ listing the downsides or negatives.
+**Don’t say:** Avoid listing the downsides or negatives in a sentence _before_ listing the positives or benefits.
+
+That second version was originally written as the explanation for this. It immediately became the example illustrating the point.
 
 ### Action-Purpose-Context
 Where applicable, start with the action (_what_ you do, and _how_), then the action’s purpose (_why_ you would do it), and provide context if needed.
