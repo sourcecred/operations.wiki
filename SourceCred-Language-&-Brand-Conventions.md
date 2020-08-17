@@ -13,7 +13,7 @@ This is the name of the project itself. Write it as **“SourceCred”** (capita
 Cred is the metric used for every contribution a contributor has made to a SourceCred project. The Cred value for each contribution is measured organically by the community members. Capitalize all use of Cred to indicate that this is a specific concept, a term with explicit meaning, and not an accidental typo of (e.g.) “credit”.
 
 #### Grain
-Grain is a community-specific digital currency and is issued on the basis of Cred scores. Capitalize all use of Grain to indicate that this is a specific concept, a term with explicit meaning, and not the actual agricultural product.
+Grain is a community-specific digital currency (a token), issued on the basis of Cred scores. Capitalize all use of Grain to indicate that this is a specific concept, a term with explicit meaning, and not the actual agricultural product.
 
 #### Harvest
 SourceCred Harvests are the Grain distribution mechanism, and is a two-fold process: 
