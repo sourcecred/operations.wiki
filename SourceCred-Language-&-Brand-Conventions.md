@@ -52,22 +52,24 @@ Use of every level consecutively is not required. For instance, this wiki page i
 Active voice describes sentences where the subject performs the action of a verb, whereas in passive voice the subject is acted upon by the verb. (Serendipitously, the first half of that sentence is in active voice, while the second half is in passive voice.)
 
 Example:  
-**Do use:** _“Join our Discord to meet other contributors.”_  
-**Don’t do:** “Joining our Discord will allow you to meet other contributors.”
+✅ **Do use:** _“Join our Discord to meet other contributors.”_  
+❌ **Don’t do:** _“Joining our Discord will allow you to meet other contributors.”_
 
 This [YourDictionary.com page on active versus passive voice](https://examples.yourdictionary.com/examples-of-active-and-passive-voice.html) explains the differences with a lot more depth and examples.
 
-#### Use descriptive link texts
-Links can be taken out of the context of their containing sentence, which is a common way that screen reader users navigate through webpages. In the active voice section above, the link text reads “YourDictionary.com page on active versus passive voice” by itself. If the link had instead been for “This YourDictionary.com page” (or worse, just “This”), out of context it would not explain where it takes the user.
+#### Use descriptive link and button texts
+Links can be taken out of the context of their containing sentence, which is a common way that screen reader users navigate through webpages. In the active voice section above, the link text reads “YourDictionary.com page on active versus passive voice” by itself. If the link had instead been for “This YourDictionary.com page” (or worse, just “This”), it would not explain clearly where it takes the user.
 
-✅ Make links like “[Join our Discord server](https://sourcecred.io/discord)”
+✅ Make links like “[Join our Discord server](https://sourcecred.io/discord)”  
 ❌ Don’t make links like “Join our Discord Server by [clicking here](https://sourcecred.io/discord)”
 
-#### Positive before negative
-**Do say:** List positives or benefits in a sentence first, _before_ listing the downsides or negatives.  
-**Don’t say:** Avoid listing the downsides or negatives in a sentence _before_ listing the positives or benefits.
+This same principle applies for all button labels.
 
-That second version was originally written as the explanation for this. It immediately became the example illustrating the point.
+#### Positive before negative
+✅ **Do say:** List positives or benefits in a sentence first, _before_ listing the downsides or negatives.  
+❌ **Don’t say:** Avoid listing the downsides or negatives in a sentence _before_ listing the positives or benefits.
+
+That second example was originally written as the explanation for this. It immediately became the example illustrating the point.
 
 #### Action-Purpose-Context
 Where applicable, start with the action (_what_ you do, and _how_), then the action’s purpose (_why_ you would do it), and provide context if needed.
@@ -83,7 +85,7 @@ Emojis give flair and color to otherwise dry texts.
 - ✅ Do use emoji to complement still-complete, clear (and accessible) sentences;
 - ❌ Replace necessary words with emojis.
 
-A screen reader or visually impaired user may hear the second item as an instruction, rather than an example of what _not_ to do.
+A screen reader or visually impaired user may interpret the second item as an instruction, rather than an example of what _not_ to do.
 
 #### Avoid run-on sentences
 One of our contributors (*cough*Faruk*cough*) has a tendency to write sentences that continue going like a long stream of thought, with multiple compound clauses to explain concepts just mentioned, often full of commas, and having a somewhat erratic or inconsistent flow, as a result.
