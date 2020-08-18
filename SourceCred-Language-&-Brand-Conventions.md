@@ -34,14 +34,14 @@ SourceCred currently has two policies for how a project distributes Grain:
 📝 **Note:** The `BALANCED` policy that currently exists is slated to be renamed to `EQUALIZER` moving forward, with a new `BALANCED` policy that does a more, err, _balanced_ balancing. See the proposal below.
 
 ##### 🛑🛑 CAUTION: FUTURE FEATURE PROPOSAL 🛑🛑  
-There are three different policies you can use for grain distribution in each Harvest:
-
-- **`IMMEDIATE`** splits Grain evenly based on everyone’s Cred earned per the most recent Cred interval. (default: last week)
-- `and/or` _exclusively one of the following:_
-  - **`BALANCED`** splits Grain based on lifetime Cred. This will accommodate a retroactively-updated Cred shift by equalizing compensation  **gradually**, overpaying Grain out to previously underpaid contributors (e.g. 200%) and _underpaying_ Grain out to overpaid ones (e.g. 50%), and does so until the lifetime distribution has achieved balance again.
-  - **`EQUALIZER`** splits Grain based on lifetime Cred. This will accommodate a retroactively-updated Cred shift by equalizing compensation **as soon as possible**, using as few Harvests as possible to achieve lifetime distribution balance. **Note:** This means that overpaid contributors might receive 0 Grain for some period of time, if it takes more than one full Harvest worth of Grain distribution to achieve balance.
-
-A project can use a single policy, or a combination of two policies, **IMMEDIATE** and either **BALANCED** or **EQUALIZER**, with different Grain payout amounts for each policy if desired. BALANCED and EQUALIZER are mutually exclusive.
+> There are three different policies you can use for grain distribution in each Harvest:
+> 
+> - **`IMMEDIATE`** splits Grain evenly based on everyone’s Cred earned per the most recent Cred interval. (default: last week)
+> - `and/or` _exclusively one of the following:_
+>   - **`BALANCED`** splits Grain based on lifetime Cred. This will accommodate a retroactively-updated Cred shift by equalizing compensation  **gradually**, overpaying Grain out to previously underpaid contributors (e.g. 200%) and _underpaying_ Grain out to overpaid ones (e.g. 50%), and does so until the lifetime distribution has achieved balance again.
+>   - **`EQUALIZER`** splits Grain based on lifetime Cred. This will accommodate a retroactively-updated Cred shift by equalizing compensation **as soon as possible**, using as few Harvests as possible to achieve lifetime distribution balance. **Note:** This means that overpaid contributors might receive 0 Grain for some period of time, if it takes more than one full Harvest worth of Grain distribution to achieve balance.
+> 
+> A project can use a single policy, or a combination of two policies, **IMMEDIATE** and either **BALANCED** or **EQUALIZER**, with different Grain payout amounts for each policy if desired. BALANCED and EQUALIZER are mutually exclusive.
 
 ## Syntax and document structure formatting
 
