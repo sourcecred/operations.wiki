@@ -24,7 +24,7 @@ This measures the Cred earned by all contributors since the last cycle (default:
 #### Grain Distribution
 This distributes Grain based on the Cred Contribution Graph, generally using a slower cycle (default: once a week). There are Grain Distribution Policies that govern how much Grain is awarded, and at what rate. A project can have a common funding pool for Grain and decide to use one portion of it with one policy, and a different portion using another policy. 
 
-##### Grain Distribution Policies
+#### Grain Distribution Policies
 
 SourceCred currently has two policies for how a project distributes Grain:
 
@@ -33,7 +33,7 @@ SourceCred currently has two policies for how a project distributes Grain:
 
 📝 **Note:** The `BALANCED` policy that currently exists is slated to be renamed to `EQUALIZER` moving forward, with a new `BALANCED` policy that does a more, err, _balanced_ balancing. See the proposal below.
 
-🛑🛑 **CAUTION: FUTURE FEATURE PROPOSAL** 🛑🛑  
+##### 🛑🛑 CAUTION: FUTURE FEATURE PROPOSAL 🛑🛑  
 There are three different policies you can use for grain distribution in each Harvest:
 
 - **`IMMEDIATE`** splits Grain evenly based on everyone’s Cred earned per the most recent Cred interval. (default: last week)
