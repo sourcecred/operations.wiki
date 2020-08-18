@@ -16,10 +16,22 @@ Cred is the metric used for every contribution a contributor has made to a Sourc
 Grain is a community-specific digital currency (a token), issued on the basis of Cred scores. Capitalize all use of Grain to indicate that this is a specific concept, a term with explicit meaning, and not the actual agricultural product.
 
 #### Harvest
-SourceCred Harvests are the Grain distribution mechanism, and is a two-fold process: 
-measuring the Cred earned by all contributors since the last Harvest, as well as lifetime Cred scores for all contributors period, 
+SourceCred Harvests are a two-fold process describing the calculation of Cred scores and the subsequent distribution of Grain, accordingly:
 
-#### Harvesting (Grain Distribution) Policies
+##### Cred Calculation
+This measures the Cred earned by all contributors since the last cycle (default: every 6 hours), as well as lifetime Cred scores for all contributors period. SourceCred first gathers all the data via the plugins (e.g. Discourse posts, GitHub Pull Requests), then recomputes the Cred Contribution Graph.
+
+##### Grain Distribution
+This distributes Grain based on the Cred Contribution Graph, generally using a slower cycle (default: once a week). There are Grain Distribution Policies that govern how much Grain is awarded, and at what rate. A project can have a common funding pool for Grain and decide to use one portion of it with one policy, and a different portion using another policy. 
+
+###### Grain Distribution Policies
+
+SourceCred currently has two policies for how a project distributes Grain:
+
+- **IMMEDIATE:** splits Grain evenly based on everyone’s Cred earned per the most recent Cred interval. (default: last week)
+- **BALANCED:** splits Grain based on lifetime Cred. This will accommodate a retroactively-updated Cred shift by equalizing compensation **as soon as possible**, using as few Harvests as possible to achieve lifetime distribution balance. **Note:** This means that overpaid contributors might receive 0 Grain for some period of time, if it takes more than one full Harvest worth of Grain distribution to achieve balance.
+
+📝 **Note:** The `BALANCED` policy that currently exists is slated to be renamed to `EQUALIZER` moving forward, with a new `BALANCED` policy that does a more, err, _balanced_ balancing. See the proposal below.
 
 ⚠️ **NOTE: FUTURE FEATURE PROPOSAL**  
 There are three different policies you can use for grain distribution in each Harvest:
