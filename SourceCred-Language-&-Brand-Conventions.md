@@ -1,6 +1,6 @@
 These are proposed language & brand conventions. These guidelines helps establish a consistent voice for our documentation, website, and Wiki content. Some are general grammatical recommendations to improve clarity and understanding in language. The larger purpose is to create consistency and a shared understanding, a “being on the same page” kind of harmony between all Participants. 
 
-**Why:** Consistent use of these terminologies lessens the cognitive load for everyone involved, improves how well others understand what you write, and makes the project more accessible to newcomers.
+**Why:** Consistent use of these terminologies lessens the cognitive load for everyone involved, improves how well others understand what you write, and makes the project more accessible to newcomers. While this is mainly for all use on the public website and repositories of SourceCred, being consistent about them in informal channels too (e.g. Discord, Discourse) will be even more wonderful.
 
 💖 Remember not to feel bad for doing or having done any of these in different ways! These are supportive encouragements, not punitive rules that must be adhered to. Like everything else these are subject to change over time, and already have changed in the past.
 
