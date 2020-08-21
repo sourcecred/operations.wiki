@@ -129,3 +129,7 @@ One of our Participants (*cough*Faruk*cough*) has a tendency to write sentences 
 Try not to do _that. 👆🏼_
 
 (Transparency: Faruk wrote that sentence himself.)
+
+----
+
+Hey. Thank you for reading this. You are great. 💖
