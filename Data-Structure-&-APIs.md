@@ -5,35 +5,11 @@ TBD.
 ## SourceCred Explorer
 
 These data models describe what values are available for the SC Explorer User Interface _per contributor_.
+https://whimsical.com/A6EEdJgLwX3K4VTroURP3b
 
-### Cred and Grain values
-
-- Current Cred score
-- Cred earned per `<variable time period>` (default: week)
-- Cred earned over lifetime
-- Current Grain owned
-- Grain earned since last Harvest
-- Grain earned over lifetime
-
-Additional values are broken down by plugin:
-
-### Discord Plugin
-
-- Messages by time (most recent) or interval (default: last week)
-- Messages' Emojis (**Note:** the SourceCred emoji counts for 16 regular emojis)
-- Highest Cred-earning messages
-- Highest Cred-earning messages in lifetime
-
-### Discourse Plugin
-
-- Posts or replies made
-- Posts or replies that earned Cred (received a Like)
-- Posts or replies that earned the most Cred in the last interval (default: week)
-
-### GitHub Plugin
-
-- Issues worked on (?)
-- (Merged) Pull Requests submitted
-- (Merged) Pull Requests contributed to
-
-Detailed overviews of Plugin APIs and their data models are TBD.
+Code pointers:
+    - [Core node/edge types in the graph](https://github.com/sourcecred/sourcecred/blob/b1e766e53bfc393bd4461d1705241d1fb0ecc548/src/core/graph.js#L122-L145)
+    - [Enhanced CredNode / CredEdge types in the CredView](https://github.com/sourcecred/sourcecred/blob/b1e766e53bfc393bd4461d1705241d1fb0ecc548/src/analysis/credView.js#L37-L56)
+    - [methods for getting the in/out flows for a node](https://github.com/sourcecred/sourcecred/blob/b1e766e53bfc393bd4461d1705241d1fb0ecc548/src/analysis/credView.js#L220-L226)
+    - [node cred summary](https://github.com/sourcecred/sourcecred/blob/b1e766e53bfc393bd4461d1705241d1fb0ecc548/src/analysis/credData.js#L23-L32)
+    - [an example of a PluginDeclaration (github)](https://github.com/sourcecred/sourcecred/blob/master/src/plugins/github/declaration.js)
