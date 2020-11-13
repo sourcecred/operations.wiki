@@ -27,18 +27,14 @@ SourceCred computes a (big) Cred Contribution Graph, consisting of nodes and edg
 ### Grain
 Grain is a community-specific digital currency (a token), issued on the basis of Cred scores. Capitalize all use of Grain to indicate that this is a specific concept, a term with explicit meaning, and not the actual agricultural product.
 
-### Harvest
-SourceCred Harvests are a two-fold process describing the calculation of Cred scores and the subsequent distribution of Grain, accordingly:
-
-#### Cred Calculation
+#### Cred Calculation, Cred Computation, Cred Graph Computation
 This measures the Cred earned by all Participants since the last cycle (default: every 6 hours), as well as lifetime Cred scores for all Participants period. SourceCred first gathers all the data via the plugins (e.g. Discourse posts, GitHub Pull Requests), then recomputes the Cred Contribution Graph.
 
 #### Grain Distribution
 This distributes Grain based on the Cred Contribution Graph, generally using a slower cycle (default: once a week). There are Grain Distribution Policies that govern how much Grain is awarded, and at what rate. A project can have a common funding pool for Grain and decide to use one portion of it with one policy, and a different portion using another policy. 
 
 #### Grain Distribution Policies
-
-See our documentation for the [Grain Distribution Policies](https://sourcecred.io/docs/beta/grain#grain-distribution-policies).
+Grain distributions can happen in more ways than one, simultaneously. Our Grain Distribution Policies allow you to issue specific amounts based on e.g. lifetime Cred scores, and other amounts based only on recent Cred scores. See our documentation for the [currently supported Grain Distribution Policies](https://sourcecred.io/docs/beta/grain#grain-distribution-policies).
 
 ### Plugins
 
