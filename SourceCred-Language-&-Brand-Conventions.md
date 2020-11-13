@@ -101,7 +101,7 @@ Emojis give flair and color to otherwise dry texts. They add personality, but th
 - ✅ Do use emoji to complement still-complete, clear (and accessible) sentences;
 - ❌ Replace necessary words with emojis.
 
-A screen reader or visually impaired user may interpret the second item as an instruction, rather than an example of what _not_ to do.
+A visually impaired person or someone using screen reader technology may interpret the second item as an instruction, rather than an example of what _not_ to do.
 
 ### Avoid run-on sentences
 One of our Participants (*cough*Faruk*cough*) has a tendency to write sentences that continue going like a long stream of thought, with multiple compound clauses to explain concepts just mentioned, often full of commas, and having a somewhat erratic or inconsistent flow, as a result.
