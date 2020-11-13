@@ -10,7 +10,7 @@ These are proposed language & brand conventions. These guidelines helps establis
 This is the name of the project itself. Write it as **“SourceCred”** (capital S, capital C, all else lowercase), or **SC** (in capitals) for short. When writing about the GitHub organization, repository, or any other code-based instance, use `sourcecred` (all lowercase). Do not use `sc` (lowercase shorthand) to refer to code-related cases where the name is `sourcecred`.
 
 ### Participants
-Any person participating in a SourceCred project is a Participant (capital P). Participants are usually people, who have one or more user accounts on the services from which data is tracked via [Plugins](#Plugins). Any contributions that a Participant makes earn Cred.
+Any person participating in a SourceCred project is a Participant (capital P). Participants are usually people, who have one or more user accounts on the services from which data is tracked via [Plugins](#Plugins). Any contribution that a Participant makes earns them Cred.
 
 Participants can also be bots or organizations. For instance, any project or community that runs a SourceCred instance (other than SourceCred itself) would by default have the SourceCred GitHub organization as a Participant in that project, for the flow of Cred.
 
